@@ -19,6 +19,7 @@ module "postgresql" {
   common_tags   = var.common_tags
   business_area = "cft"
   pgsql_version = "15"
+  service_criticality = var.env == "prod" ? var.service_criticality : 1
 
   admin_user_object_id           = var.jenkins_AAD_objectId
   enable_schema_ownership        = true

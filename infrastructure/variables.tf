@@ -57,3 +57,9 @@ variable "force_user_perms_trigger" {
 variable "cft_subscription_id" {
   default = ""
 }
+
+variable "service_criticality" {
+  description = "Production service criticality rating from 1 to 5."
+  type        = number
+  default     = 1
+}
