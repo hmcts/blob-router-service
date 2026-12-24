@@ -2,3 +2,4 @@ allowed_client_certificate_thumbprints = ["792265A947D0C76D4F67A0878B1D06E60976D
 apim_suffix                            = "test"
 force_user_perms_trigger               = "2"
 cft_subscription_id                    = "8a07fdcd-6abd-48b3-ad88-ff737a4b9e3c"
+pg_sku                                 = "GP_Standard_D2s_v3"
