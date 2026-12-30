@@ -63,3 +63,9 @@ variable "service_criticality" {
   type        = number
   default     = 1
 }
+
+variable "pg_sku" {
+  description = "The SKU of the PostgreSQL Flexible Server"
+  type        = string
+  default     = "GP_Standard_D2s_v3"
+}
